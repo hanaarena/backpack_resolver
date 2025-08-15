@@ -27,7 +27,8 @@
     "paths": {
       "@/*": ["src/*"]
     },
-    "declaration": true
+    "declaration": true,
+    "jsxImportSource": "@emotion/react"
   },
   "include": ["src"]
 }

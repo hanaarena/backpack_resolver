@@ -21,7 +21,7 @@
   --grid-background-color: #8B6B4E; 
   --grid-cell-color: #D4C0A8; 
   --grid-gap: 2px; 
-  --cell-size: 40px; 
+  --cell-size: min(50px, 10vw);
 }
 
 

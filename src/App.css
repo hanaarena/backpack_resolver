@@ -1,4 +1,5 @@
 .app-background {
+	position: fixed;
 	width: 100vw;
 	height: 100vh;
 	background: url('../imgs/background.webp') no-repeat center center fixed;
